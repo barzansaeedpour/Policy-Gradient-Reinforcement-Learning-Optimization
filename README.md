@@ -12,9 +12,11 @@ By combining targeted exploitation seeds from the NN with randomly sampled explo
 
 The code is written in Python 3.8+. To install the required dependencies, run:
 ```bash
-git clone https://github.com/your-username/your-repo-name.git
-cd your-repo-name
+git clone https://github.com/barzansaeedpour/Policy-Gradient-Reinforcement-Learning-Optimization.git
+cd Policy-Gradient-Reinforcement-Learning-Optimization
+
 pip install -r requirements.txt
+```
 
 *(Note: Standard packages such as `numpy`, `scipy`, `matplotlib`, and `torch` are required.)*
 
