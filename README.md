@@ -3,7 +3,7 @@
 > **Note for Reviewers:** This repository contains the official source code and supplementary materials for the manuscript submitted to *Applied Soft Computing* (Manuscript Number: **ASOC-D-26-11483**).
 
 ## 📌 Overview
-
+ 
 This project implements a hybrid optimization framework that leverages a lightweight Neural Network (NN) trained via a brief policy-gradient reinforcement learning phase to generate informed initial populations for global optimizers like Particle Swarm Optimization (PSO) and Differential Evolution (DE).
 
 By combining targeted exploitation seeds from the NN with randomly sampled exploration seeds, the framework significantly improves early-stage convergence and final solution quality on complex, multimodal fitness landscapes (evaluated at $D=30$ and $D=50$).
