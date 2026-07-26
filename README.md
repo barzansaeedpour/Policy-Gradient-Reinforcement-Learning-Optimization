@@ -10,11 +10,16 @@ By combining targeted exploitation seeds from the NN with randomly sampled explo
 
 ## ⚙️ Prerequisites & Installation
 
-The code is written in Python 3.8+. To install the required dependencies, run:
+The code is written in Python 3.12.1 To install the required dependencies, run:
 ```bash
 git clone https://github.com/barzansaeedpour/Policy-Gradient-Reinforcement-Learning-Optimization.git
-cd Policy-Gradient-Reinforcement-Learning-Optimization
+```
 
+```bash
+cd Policy-Gradient-Reinforcement-Learning-Optimization
+```
+
+```bash
 pip install -r requirements.txt
 ```
 
