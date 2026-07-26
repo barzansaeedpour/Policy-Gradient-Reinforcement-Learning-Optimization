@@ -29,22 +29,16 @@ pip install -r requirements.txt
 
 To run an optimization benchmark and reproduce the results discussed in the paper, use the following simple command:
 
-bash
-# Example: Run the proposed NN-guided PSO on the Ackley function for 30 runs
-python main.py --algorithm proposed --function Ackley --dim 30 --runs 30
-
-### Supported Arguments:
-* `--algorithm`: Choose from `proposed` (NN-PSO), `pso`, `de`, `gwo`, `nn_init_de`, or `nn_only`.
-* `--function`: Benchmark function name (e.g., `Ackley`, `Rastrigin`, `Schwefel`, `Levy`, `Sphere`, `Rosenbrock`).
-* `--dim`: Problem dimensionality (e.g., $30$ or $50$).
-* `--runs`: Number of independent runs for statistical reporting.
+# Example: Run the proposed algorithm on the benchmarks for 30 runs
+```bash
+python main.py
+```
 
 ## 📂 Repository Structure
 
 * `main.py`: Entry point for running optimization experiments and statistical tests.
-* `algorithms/`: Implementations of standard optimizers (PSO, DE, GWO) and the proposed NN-guided hybrid variants.
-* `benchmarks/`: Definitions of the multimodal and unimodal benchmark test functions.
-* `utils/`: Helper functions for policy-gradient training, logging, and plotting convergence curves.
+* `Result/`: The generated files, reporting the statistics and plots for comparing.
+* `requirements/`: The required packages to install
 
 ## ✉️ Contact
 
